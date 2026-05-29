@@ -25,6 +25,7 @@ func main() {
 	a, errA := strconv.Atoi(args1)
 	b, errB := strconv.Atoi(args3)
 
+	// cek tipe args
 	if errA != nil {
 		fmt.Println("Error : Argumen pertama bukan angka!\n")
 		return
